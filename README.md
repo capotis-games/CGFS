@@ -7,7 +7,7 @@
 <p align="center">
   Simulador de vuelo de Capotis Games · Beta gratuita para Windows<br>
   <a href="https://flight-simulator.capotis.com"><b>Web oficial</b></a> ·
-  <a href="../../releases/latest"><b>Descargar la última versión</b></a> ·
+  <a href="https://github.com/capotis-games/CGFS/releases/latest"><b>Descargar la última versión</b></a> ·
   <a href="https://games.capotisapps.com/legal/cgfs/">Privacidad y licencias</a>
 </p>
 
@@ -18,7 +18,7 @@
 
 ## Cómo jugar en Windows
 
-1. Ve a [**Releases → Latest**](../../releases/latest) y descarga `CGFS-<versión>-windows-x64.zip`.
+1. Ve a [**Releases → Latest**](https://github.com/capotis-games/CGFS/releases/latest) y descarga `CGFS-<versión>-windows-x64.zip`.
 2. Descomprime **la carpeta entera** (el `.exe` y el `.pck` tienen que estar juntos).
 3. Abre `CapotisFlightSimulator.exe`.
 
@@ -54,7 +54,7 @@ La versión de **iPad** está en beta privada (TestFlight). Más información en
 
 ## Problemas y sugerencias
 
-Abre un [issue](../../issues) explicando qué pasó, tu versión de Windows y tu tarjeta gráfica.
+Abre un [issue](https://github.com/capotis-games/CGFS/issues) explicando qué pasó, tu versión de Windows y tu tarjeta gráfica.
 
 ## Licencias de terceros
 
