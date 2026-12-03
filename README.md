@@ -5,7 +5,7 @@
 <h1 align="center">Capotis Flight Simulator</h1>
 
 <p align="center">
-  Simulador de vuelo de Capotis Games · Beta gratuita para Windows<br>
+  Simulador de vuelo de Capotis Games · Beta gratuita para Windows y Mac<br>
   <a href="https://flight-simulator.capotis.com"><b>Web oficial</b></a> ·
   <a href="https://github.com/capotis-games/CGFS/releases/latest"><b>Descargar la última versión</b></a> ·
   <a href="https://games.capotisapps.com/legal/cgfs/">Privacidad y licencias</a>
@@ -25,7 +25,15 @@
 Si Windows muestra *«Windows protegió su PC»*, pulsa **Más información → Ejecutar de todas formas**.
 El juego todavía no está firmado digitalmente.
 
-### Requisitos
+## Cómo jugar en Mac
+
+1. Descarga `CGFS-<versión>-macOS.dmg` desde [Releases → Latest](https://github.com/capotis-games/CGFS/releases/latest).
+2. Ábrelo y arrastra el avión a **Aplicaciones**.
+3. Ábrelo desde Aplicaciones. Está firmado y notarizado por Apple, así que se abre sin avisos.
+
+Funciona en Mac con Apple Silicon (macOS 13 o posterior) y en Mac Intel.
+
+### Requisitos en Windows
 
 | | Mínimo |
 |---|---|
